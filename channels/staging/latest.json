@@ -1,25 +1,25 @@
 {
-  "version": "1.2.9",
-  "notes": "NOWZ Staging 빌드입니다.\n\n## 변경사항\n- docs: 자동 리뷰어 지정 제거 및 Staging 후보 갱신\n- docs: 구버전 CLI 첨부 경로 호환 안내 보완",
-  "pub_date": "2026-11-30T07:21:38.737Z",
+  "version": "1.2.10",
+  "notes": "NOWZ Staging 빌드입니다.\n\n## 변경사항\n- docs: PR 증거와 최종 head 검증 기준 보완",
+  "pub_date": "2026-11-30T07:40:36.439Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDYzd1gyVTAzYVRhdGZEQ0xtRkFwZDV4cjNxV25XS1dFWFo4dVN5Qyt1eU1RU2FsMG9TdDhWcjJ5UzNYZWU2citHNysyODFhTEZTalVjMWJEQjNRZEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIyNDU0CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuOQpWT3kveDhPcXowNlorR2Vydm1jNUZtUGRrY1gwano1SXZaK2NSaXNjK2U2WTlEM2JJYlFlK2ZUNnkyUEdHd2JTR3M0U0cxR3dkWDFBRldyamQxampEdz09Cg==",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.9-ec15c3bcb1f0e70ab9394d8caea7fbae2839cf58/NOWZ.Staging_1.2.9_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDBTRzl1YlEvSWNYTFpYOHNTUytHbythbzBLM3NoaW0yM1hpSi91aGpDU3ZsM25UU3pDM3ZjckRERmNteW1qQ3hNL0NqN3dqNlAwRDJsMEo0R2FoaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzODE3CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMTAKMnpzQkpQMHRlam9GaXhDZXQrc1JjSVJXR1NRMloxYUpJSEhBcG1sbTFTak04OXlBVHRJejNneVIwL3VrejlkVWE0Vm01V1JvbmlsZWJNZmxxNlIvREE9PQo=",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDYzd1gyVTAzYVRhdGZEQ0xtRkFwZDV4cjNxV25XS1dFWFo4dVN5Qyt1eU1RU2FsMG9TdDhWcjJ5UzNYZWU2citHNysyODFhTEZTalVjMWJEQjNRZEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIyNDU0CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuOQpWT3kveDhPcXowNlorR2Vydm1jNUZtUGRrY1gwano1SXZaK2NSaXNjK2U2WTlEM2JJYlFlK2ZUNnkyUEdHd2JTR3M0U0cxR3dkWDFBRldyamQxampEdz09Cg==",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.9-ec15c3bcb1f0e70ab9394d8caea7fbae2839cf58/NOWZ.Staging_1.2.9_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDBTRzl1YlEvSWNYTFpYOHNTUytHbythbzBLM3NoaW0yM1hpSi91aGpDU3ZsM25UU3pDM3ZjckRERmNteW1qQ3hNL0NqN3dqNlAwRDJsMEo0R2FoaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzODE3CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMTAKMnpzQkpQMHRlam9GaXhDZXQrc1JjSVJXR1NRMloxYUpJSEhBcG1sbTFTak04OXlBVHRJejNneVIwL3VrejlkVWE0Vm01V1JvbmlsZWJNZmxxNlIvREE9PQo=",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDhZUUZqejYrb0p5UXVIZFhtM0ZQZ21aMU4xYjJiYTQ5MTdBZzlQOGZIYS9Zc21GQW8wUVV2dVdSVlQ1aURJRmE5QjhxUG52SE1TZndvUlNRN3pheVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzMjk1CWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuOQpOL3dDSjVBaVU5a1Fzd0NIYVNTTWlYV0tUR2c5ZUc3T0NEUms3cWtkVjZsb0YwaFhiNXVBYWhNcnlEdGY2WWp6YnBEZ1NTQjlUVk53Nm13M2txSEdEZz09Cg==",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.9-ec15c3bcb1f0e70ab9394d8caea7fbae2839cf58/NOWZ.Staging_1.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbHlzVnVMaGZ2M1dtSTJDTDIzaC9Ec252NG80Si9aeFhhT1RRUWM1U1loS1luOHdKYWlxMEpPblpWMncrMTdEa1J5U2VMSWp1MVNsSUxSdUMwUmx5Qmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NDMyCWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjEwCnM4eFN2S3Y2dDB4UjdEeGkwdXB1MkNjUDJlZ2RBYUdwSlJzcGxBVzA3RHlaMFl0dldFcWFGSEpGdUFEa1FSRU9jNzRublN0b1ZnUGE0QWZWcTR2ZENnPT0K",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDhZUUZqejYrb0p5UXVIZFhtM0ZQZ21aMU4xYjJiYTQ5MTdBZzlQOGZIYS9Zc21GQW8wUVV2dVdSVlQ1aURJRmE5QjhxUG52SE1TZndvUlNRN3pheVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzMjk1CWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuOQpOL3dDSjVBaVU5a1Fzd0NIYVNTTWlYV0tUR2c5ZUc3T0NEUms3cWtkVjZsb0YwaFhiNXVBYWhNcnlEdGY2WWp6YnBEZ1NTQjlUVk53Nm13M2txSEdEZz09Cg==",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.9-ec15c3bcb1f0e70ab9394d8caea7fbae2839cf58/NOWZ.Staging_1.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbHlzVnVMaGZ2M1dtSTJDTDIzaC9Ec252NG80Si9aeFhhT1RRUWM1U1loS1luOHdKYWlxMEpPblpWMncrMTdEa1J5U2VMSWp1MVNsSUxSdUMwUmx5Qmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NDMyCWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjEwCnM4eFN2S3Y2dDB4UjdEeGkwdXB1MkNjUDJlZ2RBYUdwSlJzcGxBVzA3RHlaMFl0dldFcWFGSEpGdUFEa1FSRU9jNzRublN0b1ZnUGE0QWZWcTR2ZENnPT0K",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_x64-setup.exe"
     }
   },
-  "candidate_tag": "staging-v1.2.9-ec15c3bcb1f0e70ab9394d8caea7fbae2839cf58",
-  "candidate_sha": "ec15c3bcb1f0e70ab9394d8caea7fbae2839cf58"
+  "candidate_tag": "staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd",
+  "candidate_sha": "7f9e541b03c31a5b3d5235f4692b52f482db36bd"
 }

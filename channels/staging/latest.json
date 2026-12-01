@@ -1,25 +1,17 @@
 {
-  "version": "1.2.10",
-  "notes": "NOWZ Staging 빌드입니다.\n\n## 변경사항\n- docs: PR 증거와 최종 head 검증 기준 보완",
-  "pub_date": "2026-11-30T07:40:36.439Z",
+  "version": "1.2.11",
+  "notes": "NOWZ Staging 빌드입니다.\n\n## 변경사항\n- feat: 로컬 Staging 빌드와 게시 자동화\n- fix: 로컬 Staging 환경과 서명 검증 보완\n- fix: 불완전한 Staging DMG의 게시 차단",
+  "pub_date": "2026-12-01T01:44:06.695Z",
+  "candidate_tag": "staging-v1.2.11-ba62236c3250bb93bd7a63ec8a0757dc7878b0ec",
+  "candidate_sha": "ba62236c3250bb93bd7a63ec8a0757dc7878b0ec",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDBTRzl1YlEvSWNYTFpYOHNTUytHbythbzBLM3NoaW0yM1hpSi91aGpDU3ZsM25UU3pDM3ZjckRERmNteW1qQ3hNL0NqN3dqNlAwRDJsMEo0R2FoaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzODE3CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMTAKMnpzQkpQMHRlam9GaXhDZXQrc1JjSVJXR1NRMloxYUpJSEhBcG1sbTFTak04OXlBVHRJejNneVIwL3VrejlkVWE0Vm01V1JvbmlsZWJNZmxxNlIvREE9PQo=",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_aarch64.app.tar.gz"
-    },
-    "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDBTRzl1YlEvSWNYTFpYOHNTUytHbythbzBLM3NoaW0yM1hpSi91aGpDU3ZsM25UU3pDM3ZjckRERmNteW1qQ3hNL0NqN3dqNlAwRDJsMEo0R2FoaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzODE3CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMTAKMnpzQkpQMHRlam9GaXhDZXQrc1JjSVJXR1NRMloxYUpJSEhBcG1sbTFTak04OXlBVHRJejNneVIwL3VrejlkVWE0Vm01V1JvbmlsZWJNZmxxNlIvREE9PQo=",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_aarch64.app.tar.gz"
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.11-ba62236c3250bb93bd7a63ec8a0757dc7878b0ec/NOWZ.Staging_1.2.11_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDhzb3FGcU5kQURZZG02amkxYmRadlhQZFljZEl1VnJPRGtXL3VYZ0ZsSnV1dExYbmZVYnA0NTBmVHZmVUM3aXFLTWZPN1FZMTY0UlZ1UWpNSE4rL3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg5MzYyCWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMTEKL1hDcFNjbXo2dDlleFlmanpuSTZhU29XU21TbUxxQUFiUXhySWI4Nk9tTFpPRC94bElLK0pFa0JucWN3NUk2L1dSQ0hQd2RqRDdqR3EwbzcxK2pxQ3c9PQo="
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbHlzVnVMaGZ2M1dtSTJDTDIzaC9Ec252NG80Si9aeFhhT1RRUWM1U1loS1luOHdKYWlxMEpPblpWMncrMTdEa1J5U2VMSWp1MVNsSUxSdUMwUmx5Qmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NDMyCWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjEwCnM4eFN2S3Y2dDB4UjdEeGkwdXB1MkNjUDJlZ2RBYUdwSlJzcGxBVzA3RHlaMFl0dldFcWFGSEpGdUFEa1FSRU9jNzRublN0b1ZnUGE0QWZWcTR2ZENnPT0K",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_x64-setup.exe"
-    },
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbHlzVnVMaGZ2M1dtSTJDTDIzaC9Ec252NG80Si9aeFhhT1RRUWM1U1loS1luOHdKYWlxMEpPblpWMncrMTdEa1J5U2VMSWp1MVNsSUxSdUMwUmx5Qmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NDMyCWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjEwCnM4eFN2S3Y2dDB4UjdEeGkwdXB1MkNjUDJlZ2RBYUdwSlJzcGxBVzA3RHlaMFl0dldFcWFGSEpGdUFEa1FSRU9jNzRublN0b1ZnUGE0QWZWcTR2ZENnPT0K",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd/NOWZ.Staging_1.2.10_x64-setup.exe"
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.2.11-ba62236c3250bb93bd7a63ec8a0757dc7878b0ec/NOWZ.Staging_1.2.11_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDdOa3cvbStvMytidDNDcWtac2d5ellCWVM5R2xQSzU1N1lhY1c0Um9IQWprNDhESUV5Z1grazJwUE04L0RTN1BkUjV3Q09LMnB6K1RZVEgvUjBRQVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg5NDE2CWZpbGU6Tk9XWiBTdGFnaW5nXzEuMi4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjExCnNUVm5TWHZFVFJ5LzhOKzZvNVZEYzVRQUx0cUJCc2w3dXZOazU3cEZUZkUzQ3RLTTFvU1pYbzk1ZnB1NldzS0JXSWJrVnVucktraEpPRFZhYk1LV0RnPT0K"
     }
-  },
-  "candidate_tag": "staging-v1.2.10-7f9e541b03c31a5b3d5235f4692b52f482db36bd",
-  "candidate_sha": "7f9e541b03c31a5b3d5235f4692b52f482db36bd"
+  }
 }

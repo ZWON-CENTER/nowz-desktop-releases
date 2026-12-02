@@ -1,0 +1,9 @@
+{
+  "version": "1.2.12",
+  "tag": "staging-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe",
+  "sha": "4a820b7131b72a304179ae97b08cc0c45494cbbe",
+  "release_pr": 221,
+  "merge_sha": "d7ee6dd59af50554060456c76e9920d1ff52af0f",
+  "deployment_id": "dpl_ArL66e5YTb6ZEbZKQc9LAcmMd4XD",
+  "deployment_sha": "d7ee6dd59af50554060456c76e9920d1ff52af0f"
+}

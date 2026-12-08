@@ -1,0 +1,9 @@
+{
+  "version": "1.2.13",
+  "tag": "staging-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4",
+  "sha": "854c2b080595df01d0ca7045c693562fa5016ec4",
+  "release_pr": 222,
+  "merge_sha": "a0133f85e45823ec75b02f57bcc738eaa17d5e7b",
+  "deployment_id": "dpl_3jU8jKySkJhhUqi5UehMjByLheUU",
+  "deployment_sha": "a0133f85e45823ec75b02f57bcc738eaa17d5e7b"
+}

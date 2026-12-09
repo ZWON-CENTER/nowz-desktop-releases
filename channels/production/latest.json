@@ -1,26 +1,26 @@
 {
-  "version": "1.2.12",
-  "notes": "NOWZ Production 빌드입니다.\n\n## 변경사항\n- fix(CLB-836): 비밀번호 오류 시 토큰 갱신 제외\n- fix(CLB-838): 학생별 지급 내역 조회 및 페이지 전환 오류 수정\n- docs(CLB-838): PR 변경 증거 첨부 규칙 추가\n- docs(CLB-838): PR 첨부용 GitHub CLI 최소 버전 명시\n- chore: 지급 내역 수정 배포를 위한 Staging 버전 갱신\n- docs: 자동 리뷰어 지정 제거 및 Staging 후보 갱신\n- docs: 구버전 CLI 첨부 경로 호환 안내 보완\n- docs: PR 증거와 최종 head 검증 기준 보완\n- docs: PR head 불일치와 리뷰어 갱신 절차 정정\n- chore: 동일 버전의 Staging 복구 후보 생성\n- feat: 로컬 Staging 빌드와 게시 자동화\n- fix: 로컬 Staging 환경과 서명 검증 보완\n- fix: 불완전한 Staging DMG의 게시 차단\n- fix: Staging DMG 누락 차단과 서명 검증 테스트 보완\n- chore: Staging 배포 버전을 1.2.12로 증가",
-  "pub_date": "2026-12-02T00:30:25.257Z",
+  "version": "1.2.13",
+  "notes": "NOWZ Production 빌드입니다.\n\n## 변경사항\n- chore: Rein 공용 하네스 연동\n- chore: Codex Git 무시 규칙 제거\n- docs: 웹 Codex 스킬에 Rein 공용 절차 연결\n- docs: AGENTS 감사 스킬 표 서식 정리\n- fix: Dependabot 의존성 취약점 해결\n- chore: Staging 배포 버전을 1.2.13으로 증가",
+  "pub_date": "2026-12-09T00:04:49.043Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYmlKTmNEMFQ1MDNIT3A3MjhUQlBrODN6VnYwMmVUKzd3VE5oSTVobVVYd0RZZnE0NmVhT3JjNTJwdTlyVjhQbDNLYkhjakh1d1VLVWNVaDA1Q05Xb3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxMDQ1CWZpbGU6Tk9XWi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEyCk9FUGVMRGQ3V2pyRmh6eVdxcmVwV3FoRWNrcDlxTjFXL1lHYlpiR1ZKSHdnT1FTWFVnWHZXQlA0RmJzdyt1UWFxVzRMSC8vVHVHTkNHNkJLR1pkMkFBPT0K",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe/NOWZ_1.2.12_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYm1SMHBQcXpaTzYzMHliT0RkOFNHOGZlOENHN2hNKzI4VldjbUg3WjBzMTJ3QnYzT0hWS04wbUhWNUF4dGlqdklQR014ajBpVWs0Z3FwbnBVWitpNGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc0MTc2CWZpbGU6Tk9XWi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEzCkZzLzZZM1dDb1hzQTRMRlJHU0pQbEZ2T01Sd0VFeUxGcm44MS9ubmZmdFRkU0ozN0o0UDgvVEc1eG9Cd3A5U2dabXNYNm1XVUR1N2UzSUNOTGFRbEFRPT0K",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4/NOWZ_1.2.13_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYmlKTmNEMFQ1MDNIT3A3MjhUQlBrODN6VnYwMmVUKzd3VE5oSTVobVVYd0RZZnE0NmVhT3JjNTJwdTlyVjhQbDNLYkhjakh1d1VLVWNVaDA1Q05Xb3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxMDQ1CWZpbGU6Tk9XWi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEyCk9FUGVMRGQ3V2pyRmh6eVdxcmVwV3FoRWNrcDlxTjFXL1lHYlpiR1ZKSHdnT1FTWFVnWHZXQlA0RmJzdyt1UWFxVzRMSC8vVHVHTkNHNkJLR1pkMkFBPT0K",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe/NOWZ_1.2.12_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYm1SMHBQcXpaTzYzMHliT0RkOFNHOGZlOENHN2hNKzI4VldjbUg3WjBzMTJ3QnYzT0hWS04wbUhWNUF4dGlqdklQR014ajBpVWs0Z3FwbnBVWitpNGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc0MTc2CWZpbGU6Tk9XWi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEzCkZzLzZZM1dDb1hzQTRMRlJHU0pQbEZ2T01Sd0VFeUxGcm44MS9ubmZmdFRkU0ozN0o0UDgvVEc1eG9Cd3A5U2dabXNYNm1XVUR1N2UzSUNOTGFRbEFRPT0K",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4/NOWZ_1.2.13_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYnZpMDgydGlpSHZrV2pOWWoyM1FPR09PK1p2M1VzbnVqYUE4ZUlqekJ6SDRnSEtHM1VXaWVjRFcwS3J2UmlMOFpJVStmOUV4N3l0bjRuTkVkZ2ZmU3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxNDIxCWZpbGU6Tk9XWl8xLjIuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xMgpCc2lLVnJYdERyYnNER0dac1lxWWVsK1NreEI0T3pBZEM1dUF0SERHOFpmVEMrek90NXlneGVWcGJkSDVYVjZrTXphWUVMS2FJQ0kzZDJoRDVNMDRCZz09Cg==",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe/NOWZ_1.2.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYmpaKzlvV25wdXBYdlA3dzd2emY2OWIvQ29oNmZtdmxjVFpheFlIekdoYXY4czFPMG1WSlZYUkVmdjdDaU8yejJoKzRjQXp1Rnk5K3dYVXFQbnNSRUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc0Njg1CWZpbGU6Tk9XWl8xLjIuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xMwpFdWM2VkI1QWtEOHNjMnl5MC93MHMyZ1o5NXFma0dRRnpSdG9GblByVEpXR01tazVXRTdHNXByZEtSTmdZZE80QUVDRTVnQ3NwNS9wWk1rUUJIb2dEdz09Cg==",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4/NOWZ_1.2.13_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYnZpMDgydGlpSHZrV2pOWWoyM1FPR09PK1p2M1VzbnVqYUE4ZUlqekJ6SDRnSEtHM1VXaWVjRFcwS3J2UmlMOFpJVStmOUV4N3l0bjRuTkVkZ2ZmU3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxNDIxCWZpbGU6Tk9XWl8xLjIuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xMgpCc2lLVnJYdERyYnNER0dac1lxWWVsK1NreEI0T3pBZEM1dUF0SERHOFpmVEMrek90NXlneGVWcGJkSDVYVjZrTXphWUVMS2FJQ0kzZDJoRDVNMDRCZz09Cg==",
-      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe/NOWZ_1.2.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUFuZ1NuR1lMYmpaKzlvV25wdXBYdlA3dzd2emY2OWIvQ29oNmZtdmxjVFpheFlIekdoYXY4czFPMG1WSlZYUkVmdjdDaU8yejJoKzRjQXp1Rnk5K3dYVXFQbnNSRUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc0Njg1CWZpbGU6Tk9XWl8xLjIuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xMwpFdWM2VkI1QWtEOHNjMnl5MC93MHMyZ1o5NXFma0dRRnpSdG9GblByVEpXR01tazVXRTdHNXByZEtSTmdZZE80QUVDRTVnQ3NwNS9wWk1rUUJIb2dEdz09Cg==",
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/production-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4/NOWZ_1.2.13_x64-setup.exe"
     }
   },
-  "candidate_sha": "4a820b7131b72a304179ae97b08cc0c45494cbbe",
-  "candidate_tag": "staging-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe",
-  "production_tag": "production-v1.2.12-4a820b7131b72a304179ae97b08cc0c45494cbbe"
+  "candidate_sha": "854c2b080595df01d0ca7045c693562fa5016ec4",
+  "candidate_tag": "staging-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4",
+  "production_tag": "production-v1.2.13-854c2b080595df01d0ca7045c693562fa5016ec4"
 }

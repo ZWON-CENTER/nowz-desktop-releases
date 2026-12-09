@@ -1,0 +1,20 @@
+{
+  "version": "1.3.0",
+  "tag": "staging-v1.3.0-bb88c7e5a46f89a6dc6fd4baddf9ba93f3f8199a",
+  "sha": "bb88c7e5a46f89a6dc6fd4baddf9ba93f3f8199a",
+  "build_source": "local",
+  "published_by": "MinhoKang",
+  "published_at": "2026-12-09T10:02:23.630Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.3.0-bb88c7e5a46f89a6dc6fd4baddf9ba93f3f8199a/NOWZ.Staging_1.3.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbDdrbUVtSlhWOGJPWllUeVlWYnp0Q05EVU03WDdQcjZGeEdjUU54TFZkUXFXSEpXa0lnbkpTdkNMckUzdXNVYWlwMElKYTlSenM1WHNQTGN5Z3RnR3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwMTY0CWZpbGU6Tk9XWiBTdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjMuMApUeElSR0tYMWkzSHRhaTI4SzlZaEltWTJ0TGtYcEw2MGdJY3p4Q2U1SUx1czZnMEZUZ2tqNFRIT21qNnVDbjZQVEliTnFGRVd3aDZ5ZUNJcUpubEZCdz09Cg==",
+      "sha256": "998de38ec3894d1f0651ac27ab1de8deb3abbb26ee6a80a68c4b50107cce0a63"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/ZWON-CENTER/nowz-desktop-releases/releases/download/staging-v1.3.0-bb88c7e5a46f89a6dc6fd4baddf9ba93f3f8199a/NOWZ.Staging_1.3.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeTY2K2ZXRXFZbCtHcUlZNWRxbDhETTUrMU0rM0ZFZ3FDeGljWmN0YzVjUGlTYjN5UEdiUjloRnFja1VoSXJVSnlDNkU4UlpMTjBDQmdsVWhlcVNCRHF3U2gyMVZCNndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwMjU1CWZpbGU6Tk9XWiBTdGFnaW5nXzEuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMApXb3NqNnNLbjhOYjFyeWJ6UFRaSjdXVndxYlVqSUZ6TkE2OWFna04xTzgwMitSK2FvNXdqNldPQ3NIVGQ1MXVrdzlNRHYrdE4rVXZQN1ZxaGU1OW5Bdz09Cg==",
+      "sha256": "343de9c0f8fcdec805b8c36776d41ce1c1198589055871010b5c287b7ed142db"
+    }
+  }
+}
